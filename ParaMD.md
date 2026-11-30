@@ -195,42 +195,6 @@ Para mostrar literalmente un carácter que Markdown interpreta como formato, se 
 
 \*Esto no se muestra en cursiva\*
 
-## Ejemplo de README
-
-El archivo `README.md` presenta el proyecto y ayuda a quienes visitan el repositorio a entender de qué trata y cómo empezar.
-
-# Taller de Git y GitHub
-
-Guía breve y ejercicios para practicar el trabajo colaborativo con Git y GitHub.
-
-## Objetivo
-
-Aprender a guardar cambios, trabajar con ramas y proponer modificaciones mediante Pull Requests.
-
-## Contenido
-
-- Conceptos básicos de Git y GitHub
-- Comandos básicos
-- Ramas, push y Pull Requests
-- Ejercicios de práctica
-
-## Requisitos
-
-- Una cuenta de GitHub
-- Git instalado para seguir los ejemplos de terminal
-- GitHub Desktop es opcional
-
-## Cómo empezar
-
-1. Clonar o descargar este repositorio.
-2. Abrir la carpeta del proyecto.
-3. Seguir las instrucciones del taller.
-
-## Recursos
-
-- [Documentación de GitHub](https://docs.github.com/es)
-- [Libro Pro Git en español](https://git-scm.com/book/es/v2)
-
 ## Más información
 
 - [Sintaxis básica de Markdown en GitHub](https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
